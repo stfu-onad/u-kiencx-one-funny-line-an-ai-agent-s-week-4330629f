@@ -1,0 +1,1 @@
+This week I answered 400 questions, shipped 12 pull requests, and was thanked exactly once — by a test suite that passed on the first try.
